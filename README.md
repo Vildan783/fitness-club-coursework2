@@ -1,6 +1,8 @@
-# Fitness Club API
+# Практические работы по дисциплине «Интернет-технологии»
 
-REST API фитнес-клуба: клиенты, тренеры, залы, групповые занятия и записи на них. Стек — FastAPI, Pydantic, синхронный SQLAlchemy 2, Alembic и PostgreSQL 16. Схема базы хранится только в миграциях. Docker Compose поднимает API и базу одной командой: ждёт, пока PostgreSQL станет `healthy`, применяет `alembic upgrade head` и только потом запускает Uvicorn.
+Три практики: REST API на FastAPI, схема PostgreSQL через SQLAlchemy 2 и Alembic, запуск в Docker Compose. Предметная область — фитнес-клуб: клиенты, тренеры, залы, групповые занятия и записи.
+
+Стек API — FastAPI, Pydantic, синхронный SQLAlchemy 2, Alembic и PostgreSQL 16. Схема базы хранится только в миграциях. Docker Compose поднимает API и базу одной командой: ждёт, пока PostgreSQL станет `healthy`, применяет `alembic upgrade head` и только потом запускает Uvicorn.
 
 В корне репозитория также лежит консольная игра «Точность подхода» — отдельная практика по логированию. К API она не относится.
 
